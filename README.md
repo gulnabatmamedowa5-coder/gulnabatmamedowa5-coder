@@ -14,7 +14,7 @@ Currently exploring deep learning, neural rendering, and AI-based image analysis
 Python • PyTorch • TensorFlow • Scikit-learn • OpenCV • MATLAB • C++ • NumPy • Pandas • SciPy • Git 
 
 ## 🎯 Interests
-Chess ♟️ • Cooking 🍳 • Anime 🎌
+Chess ♟️ • Cooking 🍳 • Anime 
 
 ## 🌐 Connect With Me
 - LinkedIn: gulnabat-mamedova
